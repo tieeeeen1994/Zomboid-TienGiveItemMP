@@ -1,0 +1,10 @@
+{
+    "IGUI_TienGiveItemMP_Giving": "Giving to %1",
+    "IGUI_TienGiveItemMP_Received": "%1 gave you %2",
+    "IGUI_TienGiveItemMP_ReceivedFloor": "Your inventory is full: %1 dropped at your feet",
+    "IGUI_TienGiveItemMP_Given": "You gave %1 to %2",
+    "IGUI_TienGiveItemMP_GivenFloor": "%1 has no room: %2 dropped at their feet",
+    "IGUI_TienGiveItemMP_TooFar": "%1 is too far away",
+    "IGUI_TienGiveItemMP_ItemCount": "%1 x%2",
+    "IGUI_TienGiveItemMP_Items": "%1 items"
+}

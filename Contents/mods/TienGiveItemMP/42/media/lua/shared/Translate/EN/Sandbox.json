@@ -1,0 +1,5 @@
+{
+    "Sandbox_TienGiveItemMP": "Tien's Give Item",
+    "Sandbox_TienGiveItemMP_GiveDistance": "Give Distance",
+    "Sandbox_TienGiveItemMP_GiveDistance_tooltip": "How many tiles away, across and along, another player can stand and still be given items. 2 is the distance vanilla allows for trading. Players must be on the same floor."
+}

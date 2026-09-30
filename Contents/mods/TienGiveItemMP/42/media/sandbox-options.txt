@@ -1,0 +1,11 @@
+VERSION = 1,
+
+option TienGiveItemMP.GiveDistance
+{
+    type = integer,
+    min = 1,
+    max = 10,
+    default = 2,
+    page = TienGiveItemMP,
+    translation = TienGiveItemMP_GiveDistance,
+}

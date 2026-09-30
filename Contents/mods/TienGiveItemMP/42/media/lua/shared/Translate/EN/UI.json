@@ -1,0 +1,13 @@
+{
+    "UI_TienGiveItemMP_Title": "Tien's Give Item",
+    "UI_TienGiveItemMP_MenuTitle": "Give Menu",
+    "UI_TienGiveItemMP_Description": "Right-click items in your inventory and pick a player standing next to you to hand them over. These settings are yours alone and do not affect anyone else on a server.",
+    "UI_TienGiveItemMP_MenuLayout": "Menu layout",
+    "UI_TienGiveItemMP_MenuLayout_tooltip": "Submenu: one Give entry that opens a list of nearby players. Main menu: a Give to (name) entry for each nearby player, right in the item menu.",
+    "UI_TienGiveItemMP_MenuLayout_Submenu": "Give > player name",
+    "UI_TienGiveItemMP_MenuLayout_Root": "Give to player name",
+    "UI_TienGiveItemMP_NotifyReceived": "Show items you receive",
+    "UI_TienGiveItemMP_NotifyReceived_tooltip": "Shows a note over your character when someone gives you items. A note about items that did not fit and fell to the floor is always shown when this is on.",
+    "UI_TienGiveItemMP_NotifyGiven": "Show items you give",
+    "UI_TienGiveItemMP_NotifyGiven_tooltip": "Shows a note over your character once the other player has your items, and whether any fell to the floor because they had no room."
+}

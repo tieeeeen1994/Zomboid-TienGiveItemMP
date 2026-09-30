@@ -1,0 +1,8 @@
+name=Tien's Give Item
+id=TienGiveItemMP
+description=Right-click items in your inventory and give them straight to a player standing next to you, no trade window and nothing to accept. Giving takes as long as dropping the items on the floor. Whatever does not fit in their inventory lands at their feet.
+author=Tien
+poster=poster.png
+icon=icon.png
+modversion=1.0.0
+category=QoL
