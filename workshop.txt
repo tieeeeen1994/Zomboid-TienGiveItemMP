@@ -22,5 +22,7 @@ description=
 description=Corpses, animals, heavy items carried in both hands, and lit candles or lanterns are not given.
 description=
 description=Build 42 only. Must be installed on the server and on every client.
+description=
+description=[url=https://ko-fi.com/tieeeeen1994][img]https://i.imgur.com/30OK0zE.png[/img][/url]
 tags=Build 42;Interface;Multiplayer
 visibility=unlisted
